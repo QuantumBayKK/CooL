@@ -1,0 +1,74 @@
+/* /products: the NorthWind Cipher product line. Uses the site tokens from site.css; adds only the
+   scroll blueprint, the film frames and the ruled product rows. */
+
+.pr-hero { padding: 168px 0 72px; }
+.pr-hero .h1 { max-width: 15ch; }
+.pr-hero .lead { max-width: 60ch; }
+
+/* ---- the blueprint: a sticky canvas beside the steps it illustrates ---- */
+.bp { position: relative; border-top: 1px solid #1C1C1C; }
+.bp__grid { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; }
+.bp__grid > * { min-width: 0; }
+.bp__step a { color: #fff; }
+.bp__stage { position: sticky; top: 72px; height: calc(100vh - 72px); min-height: 520px; }
+.bp__stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.bp__legend { position: absolute; left: 0; bottom: 28px; font-size: 13px; color: #6B6B6B; }
+.bp__steps { padding: 18vh 0 30vh; }
+.bp__step { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; max-width: 30rem; opacity: .35; transition: opacity .35s cubic-bezier(.2,.7,.1,1); }
+.bp__step.is-on { opacity: 1; }
+.bp__step h3 { font-size: 34px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.1; color: #fff; margin: 0 0 16px; }
+.bp__step p { font-size: 17px; line-height: 1.6; color: #9A9A9A; margin: 0 0 18px; }
+.bp__step .bp__who { font-size: 15px; color: #fff; margin-bottom: 14px; }
+.bp__step pre { margin: 0; background: #0A0A0A; border: 1px solid #1C1C1C; padding: 14px 16px; font: 13.5px/1.75 "Geist Mono", ui-monospace, monospace; color: #9A9A9A; overflow-x: auto; white-space: pre; }
+.bp__step pre b { color: #fff; font-weight: 400; }
+.bp__step pre .ok { color: #6FD49A; }
+.bp__step pre .bad { color: #FF7A70; }
+
+/* ---- a product section ---- */
+.prod { border-top: 1px solid #1C1C1C; padding: 140px 0 120px; }
+.prod__top { display: grid; grid-template-columns: 4fr 8fr; gap: 48px; align-items: end; margin-bottom: 56px; }
+.prod__name { font-size: clamp(64px, 9vw, 128px); font-weight: 500; letter-spacing: -0.045em; line-height: .95; color: #fff; margin: 0; }
+.prod__line { font-size: 22px; line-height: 1.45; color: #fff; margin: 0 0 12px; max-width: 34ch; }
+.prod__top .lead { margin: 0; max-width: 60ch; }
+
+.films { display: grid; grid-template-columns: 8fr 4fr; gap: 24px; margin-bottom: 72px; }
+.film { margin: 0; }
+.film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #0A0A0A; border: 1px solid #1C1C1C; }
+.film figcaption { display: flex; justify-content: space-between; gap: 16px; padding-top: 12px; font-size: 14px; color: #6B6B6B; }
+.film figcaption b { color: #fff; font-weight: 500; }
+
+.rows { border-bottom: 1px solid #1C1C1C; }
+.row { display: grid; grid-template-columns: 4fr 8fr; gap: 48px; padding: 28px 0; border-top: 1px solid #1C1C1C; }
+.row h4 { font-size: 20px; font-weight: 500; color: #fff; margin: 0; letter-spacing: -0.01em; }
+.row p { margin: 0; font-size: 17px; line-height: 1.6; color: #9A9A9A; max-width: 62ch; }
+.row p + p { margin-top: 10px; }
+.row code { font-family: "Geist Mono", ui-monospace, monospace; font-size: 14.5px; color: #fff; }
+
+.prod__act { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; align-items: center; }
+
+.prod--quiet { padding: 120px 0; }
+.prod--quiet .prod__name { font-size: clamp(56px, 7vw, 96px); }
+
+/* ---- open vs enterprise ---- */
+.tiers { width: 100%; border-collapse: collapse; margin-top: 48px; }
+.tiers th, .tiers td { text-align: left; vertical-align: top; padding: 22px 24px 22px 0; border-top: 1px solid #1C1C1C; font-size: 16px; line-height: 1.55; color: #9A9A9A; }
+.tiers thead th { font-size: 15px; font-weight: 500; color: #6B6B6B; border-top: 0; padding-bottom: 14px; }
+.tiers tbody th { color: #fff; font-weight: 500; font-size: 20px; width: 22%; }
+.tiers td b { color: #fff; font-weight: 500; }
+
+@media (max-width: 960px) {
+  .bp__grid { grid-template-columns: 1fr; gap: 0; }
+  .bp__stage { top: 64px; height: 46vh; min-height: 300px; z-index: 0; }
+  .bp__steps { padding: 4vh 0 12vh; position: relative; z-index: 1; }
+  .bp__step { min-height: 88vh; justify-content: flex-end; padding: 0 0 6vh; opacity: 1; }
+  .bp__step > * { background: #000; }
+  .films > *, .prod__top > *, .row > * { min-width: 0; }
+  .prod__top, .row, .films { grid-template-columns: 1fr; gap: 20px; }
+  .prod { padding: 96px 0 80px; }
+  .tiers thead { display: none; }
+  .tiers tr { display: block; border-top: 1px solid #1C1C1C; padding: 18px 0; }
+  .tiers th, .tiers td { display: block; border: 0; padding: 6px 0; width: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bp__step { transition: none; opacity: 1; }
+}

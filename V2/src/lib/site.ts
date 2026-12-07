@@ -227,6 +227,7 @@ export const ROUTES = [
   { path: "/console", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/studio", priority: 0.8, changeFrequency: "monthly" as const },
   { path: "/docs", priority: 0.9, changeFrequency: "weekly" as const },
+  { path: "/products", priority: 0.9, changeFrequency: "monthly" as const },
   { path: "/pricing", priority: 0.85, changeFrequency: "monthly" as const },
   { path: "/demo", priority: 0.95, changeFrequency: "monthly" as const },
   { path: "/about", priority: 0.7, changeFrequency: "monthly" as const },

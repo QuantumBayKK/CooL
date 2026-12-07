@@ -71,6 +71,7 @@ const nextConfig: NextConfig = {
       // the rewrites.
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/pricing.html", destination: "/pricing", permanent: true },
+      { source: "/products.html", destination: "/products", permanent: true },
     ];
   },
 
@@ -124,6 +125,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/", destination: "/index.html" },
       { source: "/pricing", destination: "/pricing.html" },
+      { source: "/products", destination: "/products.html" },
       { source: "/studio", destination: "/studio/index.html" },
     ];
   },
