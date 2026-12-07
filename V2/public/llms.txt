@@ -2,7 +2,7 @@
 
 > CooL is the black box for AI: a developer SDK, CLI and offline verifier that capture every change to an AI system (prompts, models, policies, tool grants), seal each one as a post-quantum signed, tamper-evident receipt in an append-only transparency log, and let anyone verify it offline, with no account and no trust in the vendor. Hardware attestation runs on Intel TDX through Phala dstack.
 
-Northwind Cipher Pvt. Ltd. (also written NorthWind Cipher; Coimbatore, India; https://northwindcipher.com) builds CooL. Northwind Cipher is a member of the NVIDIA Inception Program.
+Northwind Cipher Pvt. Ltd. (also written NorthWind Cipher; Chennai, India; https://northwindcipher.com) builds CooL. Northwind Cipher is a member of the NVIDIA Inception Program.
 
 ## Key facts
 

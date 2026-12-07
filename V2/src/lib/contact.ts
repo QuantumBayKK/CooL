@@ -37,7 +37,7 @@ export const CONTACT = {
   phoneDisplay: PHONES[0].display,
   /** Registered entity, for the footer and the structured data. */
   company: "Northwind Cipher Pvt. Ltd.",
-  city: "Coimbatore",
+  city: "Chennai",
   country: "IN",
   founders: [
     { name: "Pranauv Shrinaath S", role: "Founder & CEO", email: "pranauvshrinaath@northwindcipher.com" },
