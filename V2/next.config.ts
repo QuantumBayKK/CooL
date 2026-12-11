@@ -71,7 +71,11 @@ const nextConfig: NextConfig = {
       // the rewrites.
       { source: "/index.html", destination: "/", permanent: true },
       { source: "/pricing.html", destination: "/pricing", permanent: true },
-      { source: "/products.html", destination: "/products", permanent: true },
+      // `/products` became Foundry (the whole product line). Permanent, so old links and rankings carry over.
+      { source: "/products", destination: "/foundry", permanent: true },
+      { source: "/products.html", destination: "/foundry", permanent: true },
+      { source: "/foundry.html", destination: "/foundry", permanent: true },
+      { source: "/audit.html", destination: "/audit", permanent: true },
     ];
   },
 
@@ -125,7 +129,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/", destination: "/index.html" },
       { source: "/pricing", destination: "/pricing.html" },
-      { source: "/products", destination: "/products.html" },
+      { source: "/foundry", destination: "/foundry.html" },
+      { source: "/audit", destination: "/audit.html" },
       { source: "/studio", destination: "/studio/index.html" },
     ];
   },

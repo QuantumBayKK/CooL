@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<!-- seo:start -->
+<title>Free post-quantum audit for your domain | Northwind Cipher</title>
+<meta name="description" content="Prove you own a domain with one DNS record and get a free report on whether its public TLS endpoints accept hybrid post-quantum key exchange." />
+<link rel="canonical" href="https://northwindcipher.com/audit" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="author" content="Northwind Cipher Pvt. Ltd." />
+<meta name="theme-color" content="#000000" />
+<link rel="icon" href="/assets/favicon-solid.svg" type="image/svg+xml" />
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192" />
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+<link rel="manifest" href="/manifest.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Northwind Cipher" />
+<meta property="og:url" content="https://northwindcipher.com/audit" />
+<meta property="og:title" content="Free post-quantum audit for your domain" />
+<meta property="og:description" content="One DNS record, one report: is your domain ready for post-quantum key exchange?" />
+<meta property="og:image" content="https://northwindcipher.com/media/products/citadel-trailer.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Free post-quantum audit for your domain" />
+<meta name="twitter:image" content="https://northwindcipher.com/media/products/citadel-trailer.jpg" />
+<!-- seo:end -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/src/site.css" />
+<link rel="stylesheet" href="/src/caution.css" />
+<link rel="stylesheet" href="/src/products.css" />
+<link rel="stylesheet" href="/src/foundry.css" />
+</head>
+<body class="c">
+
+<header class="cnav" id="nav">
+<div class="cnav__in">
+<a href="/" class="brand" aria-label="Northwind Cipher · CooL — home"><i class="brand__wm" aria-hidden="true"></i></a>
+<nav class="cnav__links" aria-label="Primary">
+<a href="/#product">Product</a>
+<a href="/#get-started">Get started</a>
+<a href="/foundry">Foundry</a>
+<a href="/audit" aria-current="page">Free audit</a>
+<a href="/pricing">Pricing</a>
+<div class="cnav__menu">
+<button type="button" class="cnav__trigger" aria-expanded="false" aria-controls="menu-resources">Resources <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5"/></svg></button>
+<div class="cnav__panel" id="menu-resources">
+<a href="/studio" class="cnav__item cnav__item--feature"><b>Studio</b><span>See CooL seal, verify and catch a tampered record — live in your browser.</span></a>
+<a href="/docs" class="cnav__item"><b>Documentation</b><span>Quickstart, guides and reference.</span></a>
+<a href="/docs/cli-reference" class="cnav__item"><b>CLI reference</b><span>Every <code>cool</code> command.</span></a>
+<a href="https://github.com/Northwind-Cipher/cool-sdk" target="_blank" rel="noopener" class="cnav__item"><b>GitHub ↗</b><span>Source for the SDK and verifier.</span></a>
+<a href="https://www.npmjs.com/package/cool-nwc" target="_blank" rel="noopener" class="cnav__item"><b>npm ↗</b><span>Install <code>cool-nwc</code>.</span></a>
+</div>
+</div>
+<a href="/#company">Company</a>
+</nav>
+<div class="cnav__right">
+<a href="/docs" class="cnav__plain">Docs</a>
+<a href="https://cal.com/coolnwc" target="_blank" rel="noopener" class="cnav__cta">Book a call</a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i></button>
+</div>
+</div>
+</header>
+<div class="drawer" id="drawer">
+<a href="/#product">Product</a>
+<a href="/#get-started">Get started</a>
+<a href="/foundry">Foundry</a>
+<a href="/audit" aria-current="page">Free audit</a>
+<a href="/pricing">Pricing</a>
+<a href="/studio">Studio</a>
+<a href="/docs">Documentation</a>
+<a href="/#company">Company</a>
+<a href="https://github.com/Northwind-Cipher/cool-sdk" target="_blank" rel="noopener">GitHub ↗</a>
+<a href="https://cal.com/coolnwc" target="_blank" rel="noopener" class="btn btn--full">Book a call</a>
+</div>
+
+<main id="top">
+
+<section class="pr-hero">
+<div class="wrap">
+<p class="eyebrow" data-reveal>Free audit</p>
+<h1 class="h1" data-reveal>Is your domain ready for post-quantum?</h1>
+<p class="lead" data-reveal>Prove you own a domain with one DNS record. We check its public TLS endpoints for hybrid post-quantum key exchange, TLS versions and certificates, and give you the report. Free, and nothing is stored.</p>
+
+<div class="au-steps">
+<form class="au-box" id="au-form" autocomplete="off">
+<h3>1 · Your domain</h3>
+<p>Enter a domain you control. We only check names under it, and only after you prove ownership.</p>
+<div class="au-row">
+<input class="au-in" id="au-domain" name="domain" placeholder="example.com" required maxlength="253" inputmode="url" spellcheck="false" aria-label="Domain" />
+<button class="btn" type="submit">Get my DNS record</button>
+</div>
+</form>
+
+<div class="au-box" id="au-step2" hidden>
+<h3>2 · Prove you own it</h3>
+<p>Add this TXT record at your DNS provider. It can take a few minutes to appear. Leave it in place to re-run the audit later; remove it any time.</p>
+<dl class="au-rec">
+<dt>Name</dt><dd id="au-rec-name"></dd><button type="button" class="btn btn--ghost btn--sm" data-copy-from="#au-rec-name">Copy</button>
+<dt>Type</dt><dd>TXT</dd><span></span>
+<dt>Value</dt><dd id="au-rec-value"></dd><button type="button" class="btn btn--ghost btn--sm" data-copy-from="#au-rec-value">Copy</button>
+</dl>
+<h3>3 · Run the audit</h3>
+<p>We check the domain and <code>www</code>. Add up to three more names under the same domain if you like.</p>
+<div class="au-row">
+<input class="au-in" id="au-hosts" placeholder="api.example.com, login.example.com" spellcheck="false" aria-label="Extra host names" />
+<button class="btn" type="button" id="au-run">Run the audit</button>
+</div>
+</div>
+<p class="au-msg" id="au-msg" role="status" aria-live="polite"></p>
+</div>
+
+<div class="au-report" id="au-report" hidden></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="split">
+<div>
+<h2 class="h2">What the audit does, and does not do.</h2>
+</div>
+<ul class="fd-list">
+<li><b>Ownership first.</b> The record must be present each time the audit runs. Names that resolve to private or reserved addresses are never contacted.</li>
+<li><b>Ordinary handshakes only.</b> At most four TLS handshakes per name on port 443: hybrid X25519MLKEM768, hybrid SecP256r1MLKEM768, classical TLS 1.3, and TLS 1.2. No pages are requested and nothing is sent to your applications.</li>
+<li><b>Nothing kept.</b> The report goes to your browser. We do not store the domain or the results. Download the JSON or Markdown if you want a copy.</li>
+<li><b>Not a certification.</b> It is a point-in-time technical check of public endpoints. It is not a penetration test or a compliance attestation.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="sec band" id="beyond-websites">
+<div class="wrap">
+<h2 class="h2">Not a website?</h2>
+<p class="lead">Most cryptography lives inside applications, devices and internal services. These run inside your network, on systems you own, and the report never leaves your machines.</p>
+<div class="fd-grid">
+<a class="fd-card" href="/foundry#bastion"><span class="chip chip--live">Free · open</span><h3>Your source code</h3><p>BASTION scans a repository locally for algorithms, keys, certificates and TLS settings, and writes a CycloneDX cryptography BOM.</p><span class="fd-go">npx --yes github:Northwind-Cipher/bastion scan . →</span></a>
+<a class="fd-card" href="/foundry#platform"><span class="chip chip--lic">Licensed</span><h3>Installed software on PCs and servers</h3><p>The Citadel endpoint audit lists installed applications and the crypto libraries bundled inside them, flags end-of-life OpenSSL and finds SSH keys. Roll it out through your device-management tool.</p><span class="fd-go">citadel endpoint →</span></a>
+<a class="fd-card" href="/foundry#platform"><span class="chip chip--lic">Licensed</span><h3>Internal services, APIs and SSH</h3><p>Citadel assessments probe TLS and SSH on the internal hosts and ports you put in scope, from inside your network, and produce a CBOM and a 14-day plan.</p><span class="fd-go">citadel assess →</span></a>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="foot">
+<div class="wrap">
+<div class="foot__cols">
+<div>
+<a href="/" class="brand" aria-label="CooL — home"><i class="brand__wm" aria-hidden="true"></i></a>
+<p class="note">The verifiable system of record for AI change. Built by Northwind Cipher. Member of NVIDIA Inception.</p>
+</div>
+<div>
+<h4>Product</h4>
+<a href="/#product">Overview</a>
+<a href="/#verification">Verification</a>
+<a href="/studio">Studio</a>
+<a href="/foundry">Foundry</a>
+<a href="/audit" aria-current="page">Free audit</a>
+<a href="/pricing">Pricing</a>
+</div>
+<div>
+<h4>Developers</h4>
+<a href="/#get-started">Get started</a>
+<a href="/docs">Documentation</a>
+<a href="/docs/cli-reference">CLI reference</a>
+<a href="https://github.com/Northwind-Cipher/cool-sdk" target="_blank" rel="noopener">GitHub</a>
+<a href="https://www.npmjs.com/package/cool-nwc" target="_blank" rel="noopener">npm</a>
+</div>
+<div>
+<h4>Company</h4>
+<a href="/#company">Founders</a>
+<a href="/#faq">FAQ</a>
+<a href="https://cal.com/coolnwc" target="_blank" rel="noopener">Book a call</a>
+</div>
+<div>
+<h4>Legal</h4>
+<a href="/privacy">Privacy</a>
+<a href="/docs/license-faq">License</a>
+<a href="/security">Security</a>
+</div>
+</div>
+<div class="foot__legal">
+<span>© 2026 Northwind Cipher Pvt. Ltd. Chennai, India.</span>
+<span>Every change, sealed as it ships.</span>
+</div>
+</div>
+</footer>
+<script type="module" src="/src/app.js"></script>
+<script type="module" src="/src/caution.js"></script>
+<script src="/src/audit.js" defer></script>
+</body>
+</html>
